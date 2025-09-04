@@ -5,7 +5,7 @@ import requests
 from io import BytesIO
 
 # Paramètres du modèle
-API_KEY = "VNK0LzfyyOWxEjvKNbhb"
+API_KEY = "XXX"
 MODEL_ID = "parking-spot-occupancy-detection-fvphs"
 MODEL_VERSION = "1"
 URL = f"https://detect.roboflow.com/{MODEL_ID}/{MODEL_VERSION}?api_key={API_KEY}"
