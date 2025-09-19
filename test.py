@@ -1,6 +1,6 @@
 import requests
 
-API_KEY = "VNK0LzfyyOWxEjvKNbhb"  # ← remplace par ta vraie clé API Roboflow
+API_KEY = "XXX"  # ← remplace par ta vraie clé API Roboflow
 PROJECT = "parking-spot-occupancy-detection-fvphs"
 VERSION = "1"
 IMAGE_PATH = "parking.jpg"  # ← image à analyser
